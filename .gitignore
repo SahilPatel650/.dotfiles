@@ -1,0 +1,10 @@
+# iTerm2 runtime/session state (can contain scrollback + AI chat history)
+.config/iterm2/AppSupport/chatdb*
+.config/iterm2/AppSupport/SavedState/
+.config/iterm2/AppSupport/iterm2-daemon-1.socket.lock
+.config/iterm2/AppSupport/iTermServer-*
+.config/iterm2/AppSupport/version.txt
+
+# App runtime/cache state, not config worth versioning
+.config/Webull Desktop/
+.config/raycast/extensions/

@@ -1,0 +1,18 @@
+[user]
+    name = Sahil Patel
+    email = sahil.va.us@gmail.com
+[core]
+    pager = delta
+    excludesfile = /Users/sahil/.gitignore_global
+[push]
+    autoSetupRemote = true
+[interactive]
+    diffFilter = delta --color-only
+[delta]
+    navigate = true
+    dark = true
+    line-numbers = true
+    syntax-theme = OneHalfDark
+    paging = always
+[merge]
+    conflictstyle = diff3
