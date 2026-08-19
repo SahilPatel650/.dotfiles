@@ -8,3 +8,18 @@
 # App runtime/cache state, not config worth versioning
 .config/Webull Desktop/
 .config/raycast/extensions/
+.config/raycast/ai/
+
+# herdr: all runtime state (sessions, logs, sockets, release notes, plugin locks)
+.config/herdr/
+
+# iTerm2 live sockets (incl. secrets)
+.config/iterm2/sockets/
+
+# Generic runtime artifacts
+*.log
+*.sock
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+node_modules/
