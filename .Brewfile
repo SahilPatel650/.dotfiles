@@ -1,4 +1,4 @@
-brew "zim"
+brew "zimfw"
 brew "fzf"
 brew "zoxide"
 brew "eza"
