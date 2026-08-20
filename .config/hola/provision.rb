@@ -39,3 +39,22 @@ execute 'hide spotlight menu bar icon' do
   command "defaults -currentHost write com.apple.Spotlight MenuItemHidden -bool true && killall SystemUIServer"
   not_if 'test "$(defaults -currentHost read com.apple.Spotlight MenuItemHidden 2>/dev/null)" = "1"'
 end
+
+macos_dock do
+  apps [
+    '/System/Applications/Apps.app/',
+    '/System/Applications/Mail.app/',
+    '/System/Applications/Photos.app/',
+    '/Applications/Notion Calendar.app/',
+    '/System/Applications/Messages.app/',
+    '/Applications/Orion.app/',
+    '/System/Applications/Notes.app/',
+    '/System/Applications/iPhone Mirroring.app/',
+    '/System/Applications/System Settings.app/',
+  ]
+  orientation :bottom
+  autohide true
+  magnification false
+  tilesize 68
+  largesize 64
+end
