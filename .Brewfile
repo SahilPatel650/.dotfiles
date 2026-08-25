@@ -1,3 +1,5 @@
+### Binaries
+
 brew "zimfw"
 brew "fzf"
 brew "zoxide"
@@ -7,6 +9,12 @@ brew "bat"
 brew "delta"
 brew "herdr"
 
+# docker stuff
+brew "colima"
+brew "docker"
+brew "docker-compose"
+
+### Apps 
 cask "iterm2"
 cask "visual-studio-code"
 cask "raycast"
@@ -24,7 +32,7 @@ cask "surfshark"
 cask "shottr"
 cask "macs-fan-control"
 cask "moonlight"
-
+cask "vorssaint"
 #maybes
 cask "block-buzz"
 cask "fluidvoice"
