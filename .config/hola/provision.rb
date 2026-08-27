@@ -40,6 +40,11 @@ execute 'hide spotlight menu bar icon' do
   not_if 'test "$(defaults -currentHost read com.apple.Spotlight MenuItemHidden 2>/dev/null)" = "1"'
 end
 
+# Expose Homebrew's docker-compose as the `docker compose` CLI plugin
+link "#{ENV['HOME']}/.docker/cli-plugins/docker-compose" do
+  to "#{`brew --prefix`.strip}/opt/docker-compose/bin/docker-compose"
+end
+
 macos_dock do
   apps [
     '/System/Applications/Apps.app/',

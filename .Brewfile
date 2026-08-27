@@ -8,6 +8,7 @@ brew "mise"
 brew "bat"
 brew "delta"
 brew "herdr"
+brew "ripgrep"
 
 # docker stuff
 brew "colima"
