@@ -23,3 +23,6 @@
 *.sqlite-wal
 *.sqlite-shm
 node_modules/
+
+# Ignore zed db
+*.mdb
