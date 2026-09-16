@@ -52,7 +52,7 @@ macos_dock do
     '/System/Applications/Photos.app/',
     '/Applications/Notion Calendar.app/',
     '/System/Applications/Messages.app/',
-    '/Applications/Orion.app/',
+    '/Applications/Arc.app/',
     '/System/Applications/Notes.app/',
     '/System/Applications/iPhone Mirroring.app/',
     '/System/Applications/System Settings.app/',
@@ -63,3 +63,4 @@ macos_dock do
   tilesize 68
   largesize 64
 end
+
