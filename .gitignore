@@ -16,6 +16,9 @@
 # iTerm2 live sockets (incl. secrets)
 .config/iterm2/sockets/
 
+# Browser Harness (everything)
+.config/browser-harness/**
+
 # Generic runtime artifacts
 *.log
 *.sock
