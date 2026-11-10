@@ -15,7 +15,7 @@ brew "colima"
 brew "docker"
 brew "docker-compose"
 
-### Apps 
+### Apps
 cask "iterm2"
 cask "visual-studio-code"
 cask "raycast"
@@ -24,7 +24,7 @@ cask "font-fira-code-nerd-font"
 cask "arc"
 cask "spotify"
 # cask "tailscale" -- install via app store
-cask "claude-code"
+cask "claude-code@latest"
 cask "batfi"
 cask "betterdisplay"
 cask "notion-calendar"
@@ -34,9 +34,8 @@ cask "shottr"
 cask "macs-fan-control"
 cask "moonlight"
 cask "vorssaint"
-#maybes
-cask "block-buzz"
+cask "macpacker"
 cask "fluidvoice"
-cask "orion"
+
+### Maybes
 brew "rtk"
-cask "harper-desktop"

@@ -1,6 +1,10 @@
 alias dc='docker compose'
 alias cat='bat'
 alias wol="wakeonlan a8:a1:59:b3:1b:33"
+alias tailscale="/Applications/Tailscale.app/Contents/MacOS/Tailscale"
+alias tf="terraform"
+alias hers="herdr --session"
+export RCLONE_PASSWORD_COMMAND='security find-generic-password -a sahil -s rclone-config -w'
 
 fpath=("$HOME/.config/zsh/functions" $fpath)
 export PATH="$PATH:$HOME/.local/bin"
@@ -69,3 +73,33 @@ alias la="eza -a --icons=auto"
 alias lt="eza --tree --level=2 --icons=auto"
 alias lsize="eza -lah --sort=size --reverse --icons=auto"
 alias ltime="eza -lah --sort=modified --reverse --icons=auto"
+
+# Added by MTPLX.app — terminal command
+export PATH="$HOME/.mtplx/bin:$PATH"
+
+# Added by cua-driver-rs installer — see https://github.com/trycua/cua
+export PATH="/Users/sahil/.local/bin:$PATH"
+# >>> lean-ctx wrap codex >>>
+export OPENAI_BASE_URL="http://127.0.0.1:4444/v1"
+# <<< lean-ctx wrap codex <<<
+# lean-ctx shell hook — begin
+if [ -f "/Users/sahil/.config/lean-ctx/shell-hook.zsh" ]; then
+. "/Users/sahil/.config/lean-ctx/shell-hook.zsh"
+fi
+# lean-ctx shell hook — end
+export PATH="/opt/homebrew/opt/libpq/bin:$PATH"
+
+# >>> lean-ctx agent aliases >>>
+alias claude='LEAN_CTX_AGENT=1 BASH_ENV="$HOME/.bashenv" claude'
+alias codebuddy='LEAN_CTX_AGENT=1 BASH_ENV="$HOME/.bashenv" codebuddy'
+alias codex='LEAN_CTX_AGENT=1 BASH_ENV="$HOME/.bashenv" codex'
+alias gemini='LEAN_CTX_AGENT=1 BASH_ENV="$HOME/.bashenv" gemini'
+# <<< lean-ctx agent aliases <<<
+
+# >>> lean-ctx proxy env >>>
+# ANTHROPIC_BASE_URL omitted: Claude Pro/Max subscription authenticates against api.anthropic.com directly (set ANTHROPIC_API_KEY to route Claude through the proxy)
+# OPENAI_BASE_URL omitted: Codex is signed in with a ChatGPT subscription, whose token only authenticates against chatgpt.com (set OPENAI_API_KEY to route OpenAI through the proxy)
+export GEMINI_API_BASE_URL="http://127.0.0.1:4444"
+# Grok proxy env omitted: run `grok login` (subscription) or set XAI_API_KEY to route Grok through lean-ctx
+# Command Code omitted (no ~/.commandcode auth — run `cmd login` or set COMMAND_CODE_API_KEY)
+# <<< lean-ctx proxy env <<<

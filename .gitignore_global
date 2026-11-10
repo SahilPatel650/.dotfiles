@@ -59,3 +59,5 @@ Backups.backupdb
 .MobileBackups.trash
 MobileBackups.trash
 tmbootpicker.efi
+
+**/.claude/settings.local.json
