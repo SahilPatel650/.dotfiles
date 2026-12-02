@@ -29,3 +29,12 @@ node_modules/
 
 # Ignore zed db
 *.mdb
+
+# Credentials / auth tokens — never commit
+.config/gh/
+.config/firebase/
+.config/configstore/
+.config/mintlify/
+.config/rclone/rclone.conf
+.config/raycast/backups/
+.docker/contexts/
